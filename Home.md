@@ -9,5 +9,4 @@ Functions based on collected data from the wellbeing diary:<br>
 - search for dependencies between data series;
 - prediction of data series;
 
-### How to setup
-[link](sahlet-official/welllog-telegram/wiki/How-to-setup-project)
+### [How to setup](https://github.com/sahlet-official/welllog-telegram/wiki/How-to-setup-project)
