@@ -10,4 +10,4 @@ Functions based on collected data from the wellbeing diary:<br>
 - prediction of data series;
 
 ### How to setup
-[<TODO> link to wiki should be here]()
+[link](sahlet-official/welllog-telegram/wiki/How-to-setup-project)
