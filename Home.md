@@ -4,7 +4,7 @@ Welllog-telegram is one of the projects from the series Wayarts.
 
 ### Functions
 Functions based on collected data from the wellbeing diary:<br>
-- show descriptive statistics;
+- data visualisation and descriptive statistics;
 - make reports for some period of time;
 - search for dependencies and its type between data series;
 - find cause and effect relationships;
