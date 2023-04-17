@@ -6,7 +6,12 @@ View:
 3. Make reports for several time series on a specific time range.<br>
 4. Compare two reports - watch differences.<br>
 
+Write:
+1. Write records with one or more values (bunch) of time series.
+2. Find a template of the record by name.
+
 Some project needs:<br>
-1. Get access to the telegram chat history of a specific user.<br>
-2. Have a list of prescripted data types and type IDs.<br>
-3. Give the user a link to view data.<br>
+1. Propose user a list of data types for records.<br>
+2. Collect data in a database.<br>
+3. Have a list of prescripted data types and type IDs.<br>
+4. Give the user a link to view data.<br>
