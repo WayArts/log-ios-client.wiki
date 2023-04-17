@@ -13,5 +13,4 @@ Write:
 Some project needs:<br>
 1. Propose user a list of data types for records.<br>
 2. Collect data in a database.<br>
-3. Have a list of prescripted data types and type IDs.<br>
-4. Give the user a link to view data.<br>
+3. Give the user a link to view data.<br>
